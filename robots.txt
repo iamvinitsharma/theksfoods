@@ -1,0 +1,4 @@
+# Prototype: keep out of search until launch.
+User-agent: *
+Disallow: /
+# Production: allow all, block /cart /checkout /my-account and add Sitemap: https://theksfoods.com/sitemap_index.xml
