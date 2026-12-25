@@ -180,7 +180,7 @@
 		var add = e.target.closest('[data-add]');
 		if (add) { var pk = add.closest('.ks-card__pick'); if (pk) { closePick(pk); } addToCart(add.dataset.add, selectedVariant(add), qtyFor(add), add); if (!add.hasAttribute('data-noopen')) { setTimeout(function () { open('cart'); }, reduce ? 0 : 650); } return; }
 		var buy = e.target.closest('[data-buynow]');
-		if (buy) { addToCart(buy.dataset.buynow, selectedVariant(buy), qtyFor(buy), buy); go(KS.base + 'checkout.php'); return; }
+		if (buy) { addToCart(buy.dataset.buynow, selectedVariant(buy), qtyFor(buy), buy); setTimeout(function () { location.href = KS.base + 'checkout.php'; }, 250); return; }
 	});
 	function selectedVariant(btn) {
 		if (btn.dataset.v != null) { return +btn.dataset.v; }
